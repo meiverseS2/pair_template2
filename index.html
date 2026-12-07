@@ -2,34 +2,34 @@
 <html lang="ko"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>서사틀</title>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@100..900&family=Noto+Serif+KR:wght@200..900&family=IBM+Plex+Sans+KR&family=Gothic+A1&family=Nanum+Gothic&family=Nanum+Myeongjo&family=Gowun+Dodum&family=Gowun+Batang&family=Hahmlet:wght@100..900&family=Orbit&family=Sunflower&family=Dongle&family=Gaegu&family=Nanum+Pen+Script&family=Gamja+Flower&family=Hi+Melody&family=Jua&family=Do+Hyeon&family=Black+Han+Sans&family=Song+Myung&family=East+Sea+Dokdo&family=Yeon+Sung&family=Single+Day&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-body{margin:0;font:14px 'Noto Sans KR',sans-serif;background:#ececee;color:#222}
-header{display:flex;justify-content:space-between;align-items:center;padding:14px 28px;border-bottom:1px solid #ddd}
-header h1{font-size:22px;margin:0}
+body{margin:0;font:12px 'Noto Sans KR',sans-serif;background:#ececee;color:#222}
+header{display:flex;justify-content:space-between;align-items:center;padding:10px 24px;border-bottom:1px solid #ddd}
+header h1{font-size:18px;margin:0}
 button,select,input,textarea{font:inherit}
-.b{border:1px solid #ddd;background:#fff;border-radius:99px;padding:8px 16px;cursor:pointer}
+.b{border:1px solid #ddd;background:#fff;border-radius:99px;padding:5px 11px;cursor:pointer;font-size:12px;white-space:nowrap}
 .b.d{background:#222;color:#fff;border-color:#222}.b.r{color:#c33}
-main{display:flex;gap:24px;padding:24px 28px;height:calc(100vh - 66px)}
-aside{width:380px;flex:none;background:#fafafa;border:1px solid #ddd;border-radius:24px;overflow:auto;padding:0 24px 24px}
-section{padding:18px 0;border-bottom:1px solid #e5e5e5}
-h3{font-size:15px;margin:0 0 10px;color:#555}
-label{display:block;margin:10px 0 4px;color:#555;font-size:13px}
-input[type=text],textarea,select{width:100%;padding:10px 12px;border:1px solid #ddd;border-radius:12px;background:#fff}
-textarea{height:80px;resize:vertical}
+main{display:flex;gap:24px;padding:16px 24px;height:calc(100vh - 52px)}
+aside{width:340px;flex:none;background:#fafafa;border:1px solid #ddd;border-radius:20px;overflow:auto;padding:0 18px 18px}
+section{padding:12px 0;border-bottom:1px solid #e5e5e5}
+h3{font-size:13px;margin:0 0 6px;color:#555}
+label{display:block;margin:7px 0 3px;color:#555;font-size:11.5px}
+input[type=text],textarea,select{width:100%;padding:6px 9px;font-size:12px;border:1px solid #ddd;border-radius:9px;background:#fff}
+textarea{height:54px;resize:vertical}
 input[type=range]{width:100%}
-.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.row>*{flex:1}
-.seg{display:flex;background:#eee;border-radius:12px;padding:4px;gap:4px}
-.seg button{flex:1;border:0;background:none;padding:8px 4px;border-radius:9px;cursor:pointer}
+.row{display:flex;gap:5px;flex-wrap:wrap;align-items:center}.row>*{flex:1}
+.seg{display:flex;background:#eee;border-radius:9px;padding:3px;gap:3px}
+.seg button{flex:1;border:0;background:none;padding:5px 2px;border-radius:7px;cursor:pointer;font-size:11.5px;white-space:nowrap}
 .seg button.on{background:#fff;box-shadow:0 1px 3px #0002}
-.tp{display:flex;gap:10px}.tp button{flex:1;padding:16px;border:2px solid #ddd;border-radius:12px;background:#fff;cursor:pointer;font-weight:700}
+.tp{display:flex;gap:10px}.tp button{flex:1;padding:8px;font-size:12px;border:2px solid #ddd;border-radius:12px;background:#fff;cursor:pointer;font-weight:700}
 .tp button.on{border-color:#222}
-.c{display:flex;align-items:center;gap:8px;border:1px solid #ddd;background:#fff;border-radius:12px;padding:6px 10px}
-.c input{width:28px;height:28px;border:0;padding:0;background:none}
-.stage{flex:1;background:#fff;border-radius:28px;padding:28px;display:flex;flex-direction:column;min-width:0;overflow:auto}
-canvas{width:100%;max-width:1000px;margin:auto;border:1px solid #ccc;display:block;aspect-ratio:4/3}
-.hint{color:#777;margin:12px 4px 0;font-size:13px}
+.c{display:flex;align-items:center;gap:5px;border:1px solid #ddd;background:#fff;border-radius:9px;padding:3px 7px;font-size:11px;margin:0;white-space:nowrap}
+.c input{width:20px;height:20px;border:0;padding:0;background:none}
+.stage{flex:1;background:#fff;border-radius:22px;padding:18px;display:flex;flex-direction:column;min-width:0;overflow:hidden;align-items:center;justify-content:center}
+canvas{border:1px solid #ccc;display:block;aspect-ratio:4/3}
+.hint{color:#777;margin:8px 4px 0;font-size:11.5px;height:16px}
 @media(max-width:900px){main{flex-direction:column;height:auto}aside{width:100%}}
 </style></head><body>
 <header><h1>서사틀</h1><div class="row" style="flex:none">
@@ -56,7 +56,7 @@ canvas{width:100%;max-width:1000px;margin:auto;border:1px solid #ccc;display:blo
 <label>본문</label><textarea id="nbody" style="height:150px" placeholder="서사를 적어 주세요"></textarea></section>
 <section><h3>전체 설정</h3>
 <label><input type="checkbox" data-k="shrink" checked> 글이 넘치면 글자 크기 자동 축소</label>
-<label>글꼴</label><select data-k="font"><option>Noto Sans KR</option><option>Nanum Myeongjo</option><option>serif</option><option>sans-serif</option><option>monospace</option></select>
+<label>글꼴</label><select data-k="font"><option>Noto Sans KR</option><option>Noto Serif KR</option><option>IBM Plex Sans KR</option><option>Gothic A1</option><option>Nanum Gothic</option><option>Nanum Myeongjo</option><option>Gowun Dodum</option><option>Gowun Batang</option><option>Hahmlet</option><option>Orbit</option><option>Sunflower</option><option>Dongle</option><option>Gaegu</option><option>Nanum Pen Script</option><option>Gamja Flower</option><option>Hi Melody</option><option>Jua</option><option>Do Hyeon</option><option>Black Han Sans</option><option>Song Myung</option><option>East Sea Dokdo</option><option>Yeon Sung</option><option>Single Day</option></select>
 <div class="row" style="margin-top:8px"><button class="b" id="fontBtn">내 글꼴 파일 사용</button><small style="flex:none">TTF·OTF·WOFF</small></div>
 <label>본문 굵기</label><select data-k="wt"><option value="300">300 Light</option><option value="400" selected>400 Regular</option><option value="500">500 Medium</option><option value="700">700 Bold</option></select>
 <label>본문 글자 크기 <span data-v="fs" data-u="%"></span></label><input type="range" data-k="fs" min="60" max="160" value="100">
@@ -176,7 +176,10 @@ function render(c,k,ex){
  c.fillText(S.copy,S.cpos=='left'?58:S.cpos=='right'?W-58:W/2,H-14);
  S.stk.forEach(s=>{c.drawImage(s.el,s.x-s.w/2,s.y-s.w*s.el.height/s.el.width/2,s.w,s.w*s.el.height/s.el.width)});
 }
-function draw(){const d=Math.min(devicePixelRatio||1,2)*1.4;cv.width=W*d;cv.height=H*d;render(cx,d,false);
+const ld={};
+function fit(){const st=$('.stage'),aw=st.clientWidth-36;let w=aw;if(innerWidth>900)w=Math.min(aw,(st.clientHeight-36-24)*4/3);cv.style.width=Math.max(200,w)+'px'}
+addEventListener('resize',fit);
+function draw(){const fk=S.font+S.wt;if(!ld[fk]){ld[fk]=1;document.fonts.load(`${S.wt} 12px "${S.font}"`,'가나다').then(draw)}fit();const d=Math.min(devicePixelRatio||1,2)*1.4;cv.width=W*d;cv.height=H*d;render(cx,d,false);
  $('#gdir').textContent=S.type=='1'?'오른쪽':'하단'}
 // ---------- UI binding
 function sync(){
